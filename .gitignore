@@ -1,0 +1,39 @@
+# Python / Kivy
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Ambientes e builds
+.venv/
+venv/
+env/
+build/
+dist/
+
+# Bancos SQLite e dados locais (NÃO publicar)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Backups e exportações locais (em qualquer pasta)
+backups/
+backup/
+*.bak
+*.dump
+
+# Logs e configurações locais / segredos
+*.log
+.env
+.env.*
+!.env.example
+secrets/
+
+# Arquivos do sistema/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
