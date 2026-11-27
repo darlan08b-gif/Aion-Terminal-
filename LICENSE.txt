@@ -1,0 +1,17 @@
+AION TERMINAL — TODOS OS DIREITOS RESERVADOS
+
+Copyright (c) 2026 Autor do projeto AION.
+
+Todos os direitos sobre este código-fonte e seus materiais permanecem reservados
+ao autor do projeto, exceto quando houver autorização expressa por escrito.
+
+A disponibilização pública deste repositório destina-se à visualização e avaliação
+do projeto. Ela não concede, por si só, permissão para copiar, modificar,
+redistribuir, sublicenciar, comercializar ou criar obras derivadas deste código.
+
+O uso do nome, da identidade visual e dos materiais do AION também não está
+licenciado por este aviso.
+
+Este aviso não substitui aconselhamento jurídico. Caso o projeto incorpore
+bibliotecas, imagens, fontes ou outros materiais de terceiros, os respectivos
+termos e direitos continuam aplicáveis.
